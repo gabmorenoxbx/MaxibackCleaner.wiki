@@ -27,3 +27,5 @@ La aplicación permite seleccionar cualquier carpeta de destino, configurar la a
 ## Objetivo del proyecto
 
 Desarrollar una herramienta liviana y configurable que permita automatizar el mantenimiento de archivos en equipos Windows, reducir tareas repetitivas y mantener ordenadas las carpetas que acumulan archivos temporales o innecesarios.
+
+https://github.com/gabmorenoxbx/MaxibackCleaner.git
